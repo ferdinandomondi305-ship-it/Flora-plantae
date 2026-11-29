@@ -430,3 +430,18 @@ points';p.className='why';p.hidden=true;p.textContent=m;b.onclick=()=>{p.hidden=
 0245  try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 0246  P=ld('flora-user');if(P&&P.name){LG=P.lang||'English';enter()}else login();
 0247  </script></body></html>
+"name": "Flora: Plant Kingdom",
+"short_name": "Flora",
+"description": "Plant science study app that works offline","start_url": "./",
+"scope": "./",
+"display": "standalone",
+"background_color": "#f3f8fc",
+"theme_color": "#1769c2",
+"icons": [
+"src": "icon-192.png",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any maskable""src": "icon-512.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any maskable"
