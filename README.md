@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <meta http-equiv="refresh" content="0; url=flora.html">
+  <meta http-equiv="refresh" content="0; url=index.html">
   <title>Flora</title>
 </head>
 <body>
-  <p><a href="flora.html">Open Flora</a></p>
+  <p><a href="index.html">Open Flora</a></p>
 </body>
 </html># Flora — Plant Kingdom Study App
 
