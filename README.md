@@ -1,4 +1,13 @@
-# Flora — Plant Kingdom Study App
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="refresh" content="0; url=flora.html">
+  <title>Flora</title>
+</head>
+<body>
+  <p><a href="flora.html">Open Flora</a></p>
+</body>
+</html># Flora — Plant Kingdom Study App
 
 A single-file, **fully offline** web app for learning plant biology.
 
